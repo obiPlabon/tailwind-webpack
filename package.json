@@ -9,8 +9,8 @@
     "build": "webpack --mode=production"
   },
   "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "author": "obiPlabon",
+  "license": "MIT",
   "description": "",
   "devDependencies": {
     "@tailwindcss/postcss": "^4.1.11",
